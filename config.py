@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     postgres_db: str
     postgres_host: str = "localhost"
     postgres_port: int = 5432
-    greeting: str = "Добро пожаловать в гостевую книгу!"
+    greeting: str = "Добро пожаловать в гостевую книгу! (v2)"
 
     @property
     def database_url(self) -> str:
